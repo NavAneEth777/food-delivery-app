@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Delivery - Payment Factory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍔 Foodie Express</h1>
+    <p>Order food and pay seamlessly</p>
+  </header>
+
+  <main>
+    <div class="app-container">
+      <h2>Select Your Payment Method</h2>
+
+      <!-- Payment Options -->
+      <div class="payment-options">
+        <label for="paymentType">Choose a method:</label>
+        <select id="paymentType">
+          <option value="UPI">💳 UPI</option>
+          <option value="Wallet">👛 Wallet</option>
+          <option value="COD">💵 Cash on Delivery</option>
+          <option value="CreditCard">💳 Credit Card</option>
+        </select>
+      </div>
+
+      <!-- Proceed Button -->
+      <button id="payBtn">Proceed to Pay</button>
+
+      <!-- Result Output -->
+      <div id="result" class="result-box">
+        Select a payment method to continue.
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Foodie Express | Creational Design Patterns Demo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
